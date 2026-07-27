@@ -67,7 +67,7 @@ function generate (opts) {
 }
 
 function extendPeriod (extendString) {
-    var periods = ['\u3002', '\uFF1F', '\uFF01'],
+    var periods = ['\u3002', '\u3002', '\u3002', '\u3002', '\u3002', '\uFF1F', '\uFF01'],
         lastIndexOf = Array.prototype.lastIndexOf;
 
     for (var i = 0, eachChar; i < extendString.length; i++) {
